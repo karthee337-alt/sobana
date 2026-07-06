@@ -1,0 +1,15 @@
+/* src/styles/Customers.css */
+/* Customers page layout */
+
+.customers-page {
+  margin-left: 240px; /* sidebar offset */
+  padding: 1rem;
+}
+.customers-page h1 {
+  margin-bottom: 1rem;
+}
+.customer-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}

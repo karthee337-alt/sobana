@@ -1,0 +1,35 @@
+/* src/styles/Navbar.css */
+/* Top navigation bar styling */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-dark);
+  padding: 0.5rem 1rem;
+  color: var(--color-white);
+}
+.navbar-brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+.navbar-nav {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar-nav li {
+  list-style: none;
+}
+.navbar a {
+  color: var(--color-white);
+  padding: 0.5rem;
+  border-radius: var(--border-radius);
+  transition: background-color var(--transition-speed);
+}
+.navbar a:hover, .navbar a:focus {
+  background-color: var(--color-primary);
+  text-decoration: none;
+}

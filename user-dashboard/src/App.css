@@ -1,0 +1,57 @@
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding-top: 60px;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding-top: 60px;
+  }
+}
+.App {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+.main-nav {
+  background: white;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav button {
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.main-nav button:hover {
+  color: #4A90E2;
+}
+
+.main-nav button.active {
+  color: #4A90E2;
+  border-bottom-color: #4A90E2;
+}
+
+@media (max-width: 768px) {
+  .main-nav button {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}

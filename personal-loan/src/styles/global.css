@@ -1,0 +1,149 @@
+/* src/styles/global.css */
+/* Global resets and base typography; utility classes */
+
+/* Reset box model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Base HTML and body */
+html {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Images and media are fluid by default (responsive)【19†L304-L312】 */
+img, picture, video, canvas, svg {
+  max-width: 100%;
+  display: block;
+}
+
+/* Headings reset (no top margin) */
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+/* Paragraphs */
+p {
+  margin: 0 0 1rem 0;
+}
+
+/* Links */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+a:hover, a:focus {
+  text-decoration: underline;
+}
+
+/* Lists */
+ul, ol {
+  padding: 0;
+  margin: 0 0 1rem 1.5rem;
+}
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Buttons and form elements */
+button, input, select, textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* Focus-visible outlines (don't remove default focus)【1†L268-L276】【2†L1-L4】 */
+:focus {
+  outline: none;
+}
+:focus-visible {
+  outline: 2px dashed var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Utility: screen-reader only (visually hidden) */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Layout helpers */
+.container {
+  width: 100%;
+  padding: 0 var(--spacer);
+  margin: 0 auto;
+}
+.row { display: flex; flex-wrap: wrap; margin: 0 -0.5rem; }
+.col {
+  flex: 1 0 0%;
+  padding: 0 0.5rem;
+}
+
+/* Flexbox utilities */
+.flex { display: flex; }
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.justify-between { justify-content: space-between; }
+.align-center { align-items: center; }
+
+/* Grid utility */
+.grid { display: grid; gap: 1rem; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+  border: var(--border-width) solid transparent;
+  border-radius: var(--border-radius);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transition: background-color var(--transition-speed);
+}
+.btn:hover, .btn:focus {
+  background-color: var(--color-primary-dark);
+  text-decoration: none;
+}
+.btn-primary { background-color: var(--color-primary); }
+.btn-secondary { background-color: var(--color-secondary); }
+.btn-success { background-color: var(--color-success); }
+.btn-info    { background-color: var(--color-info); }
+.btn-warning { background-color: var(--color-warning); }
+.btn-danger  { background-color: var(--color-danger); }
+
+.text-muted {
+  color: var(--color-muted);
+}
+
+/* Disable animations if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+  }
+}

@@ -1,0 +1,25 @@
+.table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.user-table th {
+  background: #2563eb;
+  color: white;
+  padding: 14px;
+}
+
+.user-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.user-table tr:hover {
+  background: #f1f5f9;
+}

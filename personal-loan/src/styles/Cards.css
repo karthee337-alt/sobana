@@ -1,0 +1,23 @@
+/* src/styles/Cards.css */
+/* Card component styling */
+
+.card {
+  background-color: var(--color-white);
+  border: var(--border-width) solid #dee2e6;
+  border-radius: var(--border-radius);
+  padding: 1rem;
+  box-shadow: var(--box-shadow);
+}
+.card-title {
+  margin-bottom: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+.card-body {
+  font-size: 1rem;
+}
+.card-footer {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}

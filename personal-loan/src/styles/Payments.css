@@ -1,0 +1,15 @@
+/* src/styles/Payments.css */
+/* Payments page layout */
+
+.payments-page {
+  margin-left: 240px;
+  padding: 1rem;
+}
+.payments-page h1 {
+  margin-bottom: 1rem;
+}
+.payment-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}

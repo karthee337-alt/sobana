@@ -1,0 +1,35 @@
+/* src/styles/variables.css */
+/* Global CSS variables (colours, spacing, fonts) for consistent theming */
+:root {
+  /* Font and Typography */
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-size-base: 16px;
+  --line-height-base: 1.5;
+
+  /* Colours */
+  --color-bg: #f8f9fa;
+  --color-text: #212529;
+  --color-primary: #007bff;
+  --color-primary-dark: #0056b3;
+  --color-secondary: #6c757d;
+  --color-success: #28a745;
+  --color-info: #17a2b8;
+  --color-warning: #ffc107;
+  --color-danger: #dc3545;
+  --color-light: #f8f9fa;
+  --color-dark: #343a40;
+  --color-white: #ffffff;
+  --color-muted: #6c757d;
+
+  /* Spacing & Sizes */
+  --spacer: 1rem;
+  --border-radius: 0.25rem;
+
+  /* Borders and shadows */
+  --border-width: 1px;
+  --box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+
+  /* Transitions */
+  --transition-speed: 0.3s;
+}
+/* Using CSS custom properties simplifies theme maintenance【7†L214-L218】. */

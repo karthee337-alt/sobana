@@ -1,0 +1,86 @@
+.users {
+  padding: 20px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.users-header {
+  text-align: center;
+  margin-bottom: 20px;
+  animation: slideDown 0.6s ease;
+}
+
+.users-header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.users-stats {
+  margin: 15px 0;
+  font-weight: bold;
+  animation: fadeIn 0.8s ease;
+}
+
+/* GRID ANIMATION */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARD ANIMATION */
+.users-grid > div {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  animation: popUp 0.4s ease forwards;
+}
+
+.users-grid > div:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* NO DATA */
+.no-data {
+  text-align: center;
+  margin-top: 50px;
+  animation: fadeIn 0.6s ease;
+}
+
+.no-data-icon {
+  font-size: 40px;
+  animation: bounce 1.2s infinite;
+}
+
+/* SEARCH ANIMATION */
+input {
+  transition: 0.3s ease;
+}
+
+input:focus {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(0,123,255,0.4);
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes popUp {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}

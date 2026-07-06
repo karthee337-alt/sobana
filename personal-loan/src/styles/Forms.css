@@ -1,0 +1,35 @@
+/* src/styles/Forms.css */
+/* Form elements: grouping, labels, inputs, validation */
+
+.form-group {
+  margin-bottom: 1rem;
+}
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: var(--border-width) solid #ced4da;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: var(--color-danger);
+}
+.error-message {
+  margin-top: 0.25rem;
+  color: var(--color-danger);
+  font-size: 0.875rem;
+}
+/* Following ARIA guidelines for form validation【4†L259-L262】 */

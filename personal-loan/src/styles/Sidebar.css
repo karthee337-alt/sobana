@@ -1,0 +1,35 @@
+/* src/styles/Sidebar.css */
+/* Sidebar navigation styling */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 240px;
+  background-color: var(--color-light);
+  padding: 1rem;
+  overflow-y: auto;
+}
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.sidebar a {
+  display: block;
+  color: var(--color-dark);
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: var(--border-radius);
+  transition: background-color var(--transition-speed);
+}
+.sidebar a:hover, .sidebar a:focus {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+}
+.sidebar a.active {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}

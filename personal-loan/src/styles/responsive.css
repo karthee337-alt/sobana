@@ -1,0 +1,35 @@
+/* src/styles/responsive.css */
+/* Responsive breakpoints and overrides (mobile-first) */
+
+/* Mobile-first (no media query needed for smallest sizes) */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  .container { max-width: 540px; }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .container { max-width: 720px; }
+  /* Example: enable grid for navbar on larger screens */
+  .navbar-nav { flex-direction: row; }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .container { max-width: 960px; }
+  /* Show sidebar on desktop */
+  .sidebar { display: block; }
+}
+
+/* Extra large devices (1200px and up) */
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; }
+}
+
+/* Example: hiding sidebar on small screens (mobile) */
+@media (max-width: 767.98px) {
+  .sidebar { display: none; }
+}
+
+/* Additional responsive helpers could be added here based on design */

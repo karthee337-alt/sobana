@@ -1,0 +1,16 @@
+/* src/styles/Dashboard.css */
+/* Dashboard layout and card grid */
+
+.dashboard {
+  margin-top: 1rem;
+  margin-left: 240px; /* space for sidebar */
+  padding: 1rem;
+}
+.dashboard h1 {
+  margin-bottom: 1rem;
+}
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}

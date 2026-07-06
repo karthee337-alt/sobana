@@ -1,0 +1,15 @@
+/* src/styles/Loans.css */
+/* Loans page layout */
+
+.loans-page {
+  margin-left: 240px;
+  padding: 1rem;
+}
+.loans-page h1 {
+  margin-bottom: 1rem;
+}
+.loan-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}

@@ -1,0 +1,17 @@
+/* src/styles/Settings.css */
+/* Settings page layout */
+
+.settings-page {
+  margin-left: 240px;
+  padding: 1rem;
+}
+.settings-page h1 {
+  margin-bottom: 1rem;
+}
+.settings-form {
+  background-color: var(--color-white);
+  padding: 1rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  max-width: 600px;
+}

@@ -1,0 +1,18 @@
+/* src/styles/Reports.css */
+/* Reports page layout */
+
+.reports-page {
+  margin-left: 240px;
+  padding: 1rem;
+}
+.reports-page h1 {
+  margin-bottom: 1rem;
+}
+.report-item {
+  background-color: var(--color-white);
+  border: var(--border-width) solid #dee2e6;
+  padding: 1rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  margin-bottom: 1rem;
+}

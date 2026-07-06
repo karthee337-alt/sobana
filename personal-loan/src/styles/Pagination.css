@@ -1,0 +1,37 @@
+/* src/styles/Pagination.css */
+/* Pagination controls */
+
+.pagination {
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+.page-item {
+  margin: 0 0.25rem;
+}
+.page-link {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  color: var(--color-primary);
+  text-decoration: none;
+  border: var(--border-width) solid #dee2e6;
+  border-radius: var(--border-radius);
+  transition: background-color var(--transition-speed);
+}
+.page-link:hover, .page-link:focus {
+  background-color: #e9ecef;
+}
+.page-item.active .page-link {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+}
+.page-item.disabled .page-link {
+  color: var(--color-muted);
+  pointer-events: none;
+  background-color: #ffffff;
+}
+.page-link:focus {
+  outline: 2px dashed var(--color-primary);
+  outline-offset: 2px;
+}

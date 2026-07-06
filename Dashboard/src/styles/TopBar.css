@@ -1,0 +1,169 @@
+/* TopBar.css - Fixed for theme switching */
+.topbar {
+  background-color: var(--topbar-bg) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease !important;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.welcome-text {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  font-weight: normal;
+  transition: color 0.3s ease;
+}
+
+.user-name-top {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-info-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 1rem;
+  border-right: 2px solid var(--border-color);
+  transition: border-color 0.3s ease;
+}
+
+.user-avatar-top {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+}
+
+.user-details-top {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name-text {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.user-email-text {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.topbar-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+
+.topbar-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.theme-btn:hover {
+  background-color: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.logout-btn:hover {
+  background-color: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+
+/* Dark mode specific styles */
+.dark .topbar {
+  background-color: #1e293b !important;
+  border-bottom-color: #334155 !important;
+}
+
+.dark .welcome-text {
+  color: #94a3b8;
+}
+
+.dark .user-name-text {
+  color: #f1f5f9;
+}
+
+.dark .user-email-text {
+  color: #94a3b8;
+}
+
+.dark .topbar-btn {
+  background-color: #334155;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+.dark .topbar-btn:hover {
+  background-color: var(--accent);
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .topbar {
+    padding: 0.75rem 1rem;
+  }
+  
+  .user-details-top {
+    display: none;
+  }
+  
+  .welcome-text {
+    font-size: 0.875rem;
+  }
+  
+  .user-info-top {
+    padding-right: 0.5rem;
+  }
+  
+  .topbar-btn {
+    padding: 6px 12px;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-text {
+    display: none;
+  }
+  
+  .user-info-top {
+    border-right: none;
+  }
+}
